@@ -1,0 +1,6 @@
+chatgpt - openai ka free platform hai 
+gpt - 4 , aur bhi paid platform hai 
+
+playground openai ka platform hai jisse diff llm models ko access kr skte hai 
+
+open ai ki api key paid hai 

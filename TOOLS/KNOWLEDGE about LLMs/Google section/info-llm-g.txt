@@ -1,0 +1,13 @@
+bard - platform hai , open available hai 
+     - use krta hai llm models (palm , gemini ) ko
+     - diff version hai (bard advanced still develop ho rha)
+     - phle LamDA based , fir palm based tha , fir palm2 , ab gemini based 
+
+LamDA / palm / palm2 / gemini - LLM hai 
+
+bas LamDA unimodel tha baki multimodel and advanced hai
+
+makersuite - similar to open ai playground
+           - platform using llm and helping for development of other apps , website vgera 
+
+                                                          
